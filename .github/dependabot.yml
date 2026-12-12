@@ -1,10 +1,13 @@
 version: 2
 updates:
-  - package-ecosystem: "mix"
-    directory: "/"
-    open-pull-requests-limit: 20
-    schedule:
-      interval: "weekly"
+  # Upstream Blockscout Elixir/Hex dependencies (mix.exs / mix.lock) are managed
+  # via `.github/workflows/sync-upstream.yml`. Local Dependabot `mix` PRs cause
+  # merge conflicts on upstream release syncs and are overwritten by VERSION_FILES.
+  # - package-ecosystem: "mix"
+  #   directory: "/"
+  #   open-pull-requests-limit: 20
+  #   schedule:
+  #     interval: "weekly"
 
   - package-ecosystem: "github-actions"
     directories:
